@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1c1915"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#f3eee6">AM</text>
+  <rect width="64" height="64" rx="14" fill="#001E60"/>
+  <rect x="14" y="16" width="36" height="26" rx="4" fill="none" stroke="#3EE0C9" stroke-width="3"/>
+  <rect x="20" y="22" width="24" height="14" rx="2" fill="none" stroke="#4D8DFF" stroke-width="2"/>
+  <rect x="28" y="44" width="8" height="4" fill="#3EE0C9"/>
 </svg>

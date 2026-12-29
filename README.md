@@ -1,6 +1,6 @@
 # Abhinn Mishra — Portfolio
 
-Personal site for Abhinn Mishra, Member of Technical Staff II at Omnissa.
+Personal site for Abhinn Mishra, Member of Technical Staff II at Omnissa, working on Workspace ONE Windows and enterprise device management.
 
 Live site:
 

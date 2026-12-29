@@ -3,7 +3,7 @@
   var nav = document.getElementById("site-nav");
   var year = document.getElementById("year");
   var navLinks = nav ? Array.prototype.slice.call(nav.querySelectorAll("a")) : [];
-  var sections = ["about", "focus", "opensource", "work", "contact"]
+  var sections = ["overview", "assignment", "stack", "path", "opensource", "contact"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
 
