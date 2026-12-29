@@ -136,6 +136,11 @@ a:hover { color: #fff; }
   display: flex;
   flex-direction: column;
   gap: 4px;
+  position: fixed;
+  top: 108px;
+  left: 20px;
+  width: 192px;
+  z-index: 6;
 }
 
 .rail-nav a {
@@ -176,8 +181,7 @@ a:hover { color: #fff; }
   justify-content: space-between;
   gap: 16px;
   padding: 0 28px;
-  background: rgba(6, 16, 28, 0.86);
-  backdrop-filter: blur(16px);
+  background: #06101c;
   border-bottom: 1px solid var(--line);
 }
 
@@ -539,9 +543,10 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   .rail-nav {
     display: none;
     position: absolute;
-    top: calc(var(--header) + 8px);
-    left: 16px;
-    right: 16px;
+    top: calc(100% + 8px);
+    left: 14px;
+    right: 14px;
+    width: auto;
     background: #06101c;
     border: 1px solid var(--line);
     border-radius: 12px;
