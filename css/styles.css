@@ -547,6 +547,9 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
     left: 14px;
     right: 14px;
     width: auto;
+    max-height: calc(100vh - var(--header) - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: #06101c;
     border: 1px solid var(--line);
     border-radius: 12px;
